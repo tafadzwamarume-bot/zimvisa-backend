@@ -1,0 +1,21 @@
+{
+  "name": "orion-backend",
+  "version": "1.0.0",
+  "description": "eVisa backend for Orion Migration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "pg": "^8.11.3",
+    "stripe": "^14.22.0",
+    "@google/generative-ai": "^0.14.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
